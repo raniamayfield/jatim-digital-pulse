@@ -1,0 +1,50 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dashboard akademik kondisi dan pemanfaatan teknologi digital di 38 wilayah Jawa Timur periode 2022–2025.">
+  <title>Jatim Digital Pulse</title>
+
+  <link rel="stylesheet" href="leaflet.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="leaflet.js"></script>
+  <script defer src="plotly.js"></script>
+  <script defer src="app.js?v=20261223"></script>
+</head>
+
+<body>
+  <aside>
+    <a class="brand" href="#opening">
+      <span class="logo">⌁</span>
+      <span>JATIM DIGITAL<strong>PULSE</strong></span>
+    </a>
+
+    <small>NAVIGASI</small>
+    <nav aria-label="Navigasi dashboard"></nav>
+
+    <div class="asidefoot">
+      <b>Periode Data 2022–2025</b><br>
+      29 kabupaten · 9 kota
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <span>
+        DATA STORYTELLING <b> / </b>
+        <span id="crumb">Wajah digital</span>
+      </span>
+    </header>
+
+    <div class="wrap">
+      <div id="filters"></div>
+      <div id="content" aria-live="polite">
+        Memuat data Jawa Timur…
+      </div>
+    </div>
+  </main>
+</body>
+</html>

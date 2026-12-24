@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyc
+
+.env
+.env.*
+!.env.example
+
+jatim-digital-pulse-streamlit (2)-copy/
+
+*.zip
+
+.DS_Store
+Thumbs.db
